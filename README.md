@@ -41,7 +41,7 @@ The consumer stores the latest processed message in the per-app `STATE` KV bindi
 This repo deploys on every push with:
 
 ```yaml
-- uses: w7s-io/w7s-cloud@v1
+- uses: w7s-io/w7s-deploy@v1
   with:
     token: ${{ github.token }}
 ```

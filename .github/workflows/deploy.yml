@@ -21,7 +21,7 @@ jobs:
         uses: actions/checkout@v5
 
       - name: Deploy
-        uses: w7s-io/w7s-cloud@v1
+        uses: w7s-io/w7s-deploy@v1
 
       - name: Smoke test queue
         run: |
